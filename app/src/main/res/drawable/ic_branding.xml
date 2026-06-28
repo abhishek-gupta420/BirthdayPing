@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="100dp"
+    android:viewportWidth="300"
+    android:viewportHeight="100">
+    <group>
+        <path
+            android:fillColor="#AFA9EC"
+            android:pathData="M150,50" />
+        <!-- Simplified text representation as paths is hard, using a placeholder for now -->
+        <!-- Actually, I'll just use a layout-based approach if possible, but Splash API prefers drawables -->
+    </group>
+</vector>

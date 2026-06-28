@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Deep Purple Circular Background -->
+    <path
+        android:fillColor="#534AB7"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0" />
+
+    <!-- Bottom Layer: soft lavender (#EEEDFE) -->
+    <path
+        android:fillColor="#EEEDFE"
+        android:pathData="M60,140 h80 v-20 q0,-5 -5,-5 h-70 q-5,0 -5,5 z" />
+
+    <!-- Middle Layer: warm golden yellow (#FAC775) -->
+    <path
+        android:fillColor="#FAC775"
+        android:pathData="M65,115 h70 v-20 q0,-5 -5,-5 h-60 q-5,0 -5,5 z" />
+
+    <!-- Top Layer: dark purple plate/small layer -->
+    <path
+        android:fillColor="#3C3489"
+        android:pathData="M75,90 h50 v-10 q0,-5 -5,-5 h-40 q-5,0 -5,5 z" />
+
+    <!-- Candles -->
+    <path android:fillColor="#FFFFFF" android:pathData="M85,75 h2 v-15 h-2 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M99,75 h2 v-15 h-2 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M113,75 h2 v-15 h-2 z" />
+
+    <!-- Flames: red, peach, yellow -->
+    <path android:fillColor="#FF0000" android:pathData="M86,58 q0,-5 -2,-8 q2,3 2,8 z" />
+    <path android:fillColor="#FFDAB9" android:pathData="M100,58 q0,-5 -2,-8 q2,3 2,8 z" />
+    <path android:fillColor="#FFFF00" android:pathData="M114,58 q0,-5 -2,-8 q2,3 2,8 z" />
+
+    <!-- Gold Stars -->
+    <path android:fillColor="#FAC775" android:pathData="M40,60 l2,4 l4,-2 l-2,-4 l-4,2 z" />
+    <path android:fillColor="#FAC775" android:pathData="M160,70 l3,5 l5,-3 l-3,-5 l-5,3 z" />
+    <path android:fillColor="#FAC775" android:pathData="M150,140 l2,4 l4,-2 l-2,-4 l-4,2 z" />
+    <path android:fillColor="#FAC775" android:pathData="M50,150 l3,5 l5,-3 l-3,-5 l-5,3 z" />
+
+</vector>
